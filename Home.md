@@ -1,5 +1,16 @@
 ## Backlog
 
+### December 2017
+
+- [ ] Posts on business related general themes :
+  - what studying maths can teach you
+  - automating boring tasks
+  - fast information retrieval (reading long documents, finding the good people and the good sources),
+  - beating job interviews
+  - time management
+  - learning new skills (deconstruction, mastering skills)
+  - ...
+
 ### November 2017
 
 - [ ] Write `Recommended reading` section for these themes:
@@ -11,15 +22,6 @@
   - sports and technology
   - life in paris
   - diy
-
-- [ ] Posts on business related general themes :
-  - what studying maths can teach you
-  - automating boring tasks
-  - fast information retrieval (reading long documents, finding the good people and the good sources),
-  - beating job interviews
-  - time management
-  - learning new skills (deconstruction, mastering skills)
-  - ...
 
 ### October 2017
 - [x] Setup hexo :
