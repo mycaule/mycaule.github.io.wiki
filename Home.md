@@ -1,5 +1,27 @@
-TODO list
+## Backlog
 
+### November 2017
+
+- [ ] Write `Recommended reading` section for these themes:
+  - endurance sports
+  - martials arts
+  - dancing
+  - software engineering, business habits
+  - psychology, continuous improvement
+  - sports and technology
+  - life in paris
+  - diy
+
+- [ ] Posts on business related general themes :
+  - what studying maths can teach you
+  - automating boring tasks
+  - fast information retrieval (reading long documents, finding the good people and the good sources),
+  - beating job interviews
+  - time management
+  - learning new skills (deconstruction, mastering skills)
+  - ...
+
+### October 2017
 - [x] Setup hexo :
    - https://hexo.io/docs/setup.html
    - https://gist.github.com/btfak/18938572f5df000ebe06fbd1872e4e39
@@ -21,22 +43,3 @@ TODO list
    - Check my pasts Facebook posts
    - Check my Pocket archive
    - Check my private playlists in Youtube
-
-- [ ] Write `Recommended reading` section for these themes:
-  - endurance sports
-  - martials arts
-  - dancing
-  - software engineering, business habits
-  - psychology, continuous improvement
-  - sports and technology
-  - life in paris
-  - diy
-
-- [ ] Posts on business related general themes :
-  - what studying maths can teach you
-  - automating boring tasks
-  - fast information retrieval (reading long documents, finding the good people and the good sources),
-  - beating job interviews
-  - time management
-  - learning new skills (deconstruction, mastering skills)
-  - ...
