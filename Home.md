@@ -44,8 +44,8 @@
 - [ ] Add support for tags and categories in front-end side.
 
 - [x] Make the blog more socially aware:
-   - [x] Add Facebook [Social Plugins](https://developers.facebook.com/docs/plugins) for comments and like button.
-   - [x] Provide user statistics and search indexation using Google Analytics.
+   - [x] Add [Facebook Social Plugins](https://developers.facebook.com/docs/plugins) for comments and like button.
+   - [x] Provide user statistics and search indexation using [Google Analytics](https://analytics.google.com/).
 
 - [ ] Add more inspirational posts and videos
    - Check my pasts Facebook posts
