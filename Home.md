@@ -45,7 +45,7 @@ Here is what I am planning to do for the blog in the next couple of months.
    - if not, here are some other candidates [Icarus](https://github.com/ppoffice/hexo-theme-icarus), [Tranquilpeak](https://github.com/LouisBarranqueiro/hexo-theme-tranquilpeak), [Minos](https://github.com/ppoffice/hexo-theme-minos)
 
 
-- [ ] Add support for tags and categories in front-end side.
+- [x] Add support for tags and categories in front-end side.
 
 - [x] Make the blog more socially aware:
    - [x] Add [Facebook Social Plugins](https://developers.facebook.com/docs/plugins) for comments and like button.
