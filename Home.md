@@ -1,6 +1,6 @@
-# Table of Contents
-- [Ideas](Ideas)
-- [Backoffice](Backoffice)
+# Summary
+
+Here is what I am planning to do for the blog in the next couple of months.
 
 # Backlog
 
