@@ -48,7 +48,7 @@
    - [x] Provide user statistics using [Google analytics](http://www.codeblocq.com/2015/12/Add-Google-Analytics-to-your-hexo-blog/)
    - [ ] Share button, [addthis.com](http://www.addthis.com) or similar
 
-- [ ] Add more inspirational videos
+- [ ] Add more inspirational posts and videos
    - Check my pasts Facebook posts
    - Check my Pocket archive
    - Check my private playlists in Youtube
