@@ -52,3 +52,4 @@
    - Check my pasts Facebook posts
    - Check my Pocket archive
    - Check my private playlists in Youtube
+   - Check my Slack posts archive
