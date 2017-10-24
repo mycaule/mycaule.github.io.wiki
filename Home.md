@@ -43,10 +43,9 @@
 
 - [ ] Add support for tags and categories in front-end side.
 
-- [ ] Make the blog more socially aware:
-   - [x] Add ability to add comments to post using [fbcomments](https://github.com/lsmoura/hexo-fbcomments) or discourse
-   - [x] Provide user statistics using [Google analytics](http://www.codeblocq.com/2015/12/Add-Google-Analytics-to-your-hexo-blog/)
-   - [ ] Share button, [addthis.com](http://www.addthis.com) or similar
+- [x] Make the blog more socially aware:
+   - [x] Add Facebook [Social Plugins](https://developers.facebook.com/docs/plugins) for comments and like button.
+   - [x] Provide user statistics and search indexation using Google Analytics.
 
 - [ ] Add more inspirational posts and videos
    - Check my pasts Facebook posts
